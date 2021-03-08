@@ -5,6 +5,9 @@
  - debounce
  - 캐시
  - 비동기
+ - 로컬스토리지
+ - 컴포넌트
+ - restful api
 
 ## frontend
  - [ ] 이전 코드 복원
