@@ -1,5 +1,11 @@
 # backlog
 
+## guide
+ - prototype
+ - debounce
+ - 캐시
+ - 비동기
+
 ## frontend
  - [ ] 이전 코드 복원
  - [ ] 검색창 html 개발
