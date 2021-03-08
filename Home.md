@@ -17,7 +17,7 @@
    - 키보드 방향키에 따른 검색리스트 선택 -> 입력창에 보여진다.
    - (1초 이상 입력 안할때) 입력된 결과에 맞는 데이터를 검색창에 list형식으로 보여줌
    - 일치하는 글자 하이라이트
-   - input value change event or keydown or keyup 이벤트
+   - input value change event or keydown or keyup 이벤트 => input 내용 바뀐다
    - foucs 효과 -> 검색창 보여주기 -> fetch
  - 최근 검색어
    - 최근 검색 키워드 노출하기
